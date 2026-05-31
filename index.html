@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Z-INDEX PRACTICE</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">Pinlight</div>
+                <ul class="nav-links">
+                    <li><a href="#">Ana Səhifə</a></li>
+                    <li><a href="#">Layihələr</a></li>
+                    <li><a href="#">Əlaqə</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+
+        <div class="cards-container">
+
+            <div class="card card-red">
+                <h3>Qırmızı Kart</h3>
+                <p>Bu kart alt təbəqədə yerləşir.</p>
+            </div>
+
+            <div class="card card-blue">
+                <h3>Mavi Kart</h3>
+                <p>Bu kart üst təbəqədə yerləşir.</p>
+                <button class="action-btn">Modalı Aç</button>
+            </div>
+
+        </div>
+
+        <div class="overlay"></div>
+
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Bildiriş</h3>
+            </div>
+            <div class="modal-body">
+                <p>Lorem ipsum dolor sit amet consectetur.</p>
+            </div>
+            <button class="close-btn">Bağla</button>
+        </div>
+
+    </main>
+
+</body>
+</html>
